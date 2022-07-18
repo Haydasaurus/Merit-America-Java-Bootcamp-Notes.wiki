@@ -1,14 +1,14 @@
 Welcome to the Merit-America-Java-Bootcamp-Notes wiki!
 
-This is a 30 week boot-camp to teach full-stack java web application development.
+This is a A 30-week intensive program focused on Full Stack Web Application Development, including hands-on coursework in Java Development, Client-Server Programming (SQL + Spring), and Frontend Development (Classic Web + React).
 
 It covers:
 
 Languages---------(Java, JavaScript, SQL)
 
-Front-End---------(React, Redux, Bootstrap, HTML5, CSS, Jest)
+Frontend----------(React, Redux, Bootstrap, HTML5, CSS, Jest)
 
-Back-End----------(Spring Boot, PostgresSQL, JUnit)
+Backend-----------(Spring Boot, PostgresSQL, JUnit)
 
 Development Tools-(IntelliJ, Visual Studio Code, pgAdmin, Git)
 
