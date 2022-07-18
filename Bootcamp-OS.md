@@ -1,0 +1,1 @@
+This is the main area where you will read on the different tools and languages you will learn
