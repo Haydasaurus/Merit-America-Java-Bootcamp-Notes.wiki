@@ -30,6 +30,16 @@
       * [Module-1 Pair Programming]()
       * [Module-1 Capstone]()
 
+## [Weekly Hackerrank Challanges]()
+ * [Week 11]()
+ * [Week 12]()
+ * [Week 14]()
+ * [Week 15]()
+ * [Week 16]()
+ * [Week 20]()
+ * [Week 21]()
+ * [Week 23]()
+
 ## [Learners Portal]()
  * [Module-1 Weekly Assignments]()
    * [Week 00 - Orientation Week]()
