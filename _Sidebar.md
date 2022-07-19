@@ -1,4 +1,4 @@
-# Development Boot-Camp Overview
+# Merit America Java Development Boot-Camp
 
 ## [Home](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/wiki)
 
