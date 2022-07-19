@@ -28,7 +28,7 @@
       * [Module-1 Pair Programming]()
       * [Module-1 Capstone]()
 
-## [Weekly Hackerrank Challanges]()
+## [Weekly Hackerrank Challanges](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/wiki/Weekly-HackerRank-Challanges)
  * [Week 11]()
  * [Week 12]()
  * [Week 14]()
