@@ -1,11 +1,11 @@
 # Merit America Java Development Boot-Camp
 
 ## [Bootcamp OS](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/wiki/Bootcamp-OS)
- * [Module-1 Overview](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/wiki/Module-1-Overview)
+ * [Module-1 Course Overview](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/wiki/Module-1-Overview)
    * [Module-1 Course Files](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/tree/main/Bootcamp-OS/Module-1)
- * [Module-2 Overview]()
+ * [Module-2 Course Overview]()
    * [Module-2 Course Files]()
- * [Module-3 Overview]()
+ * [Module-3 Course Overview]()
    * [Module-3 Course Files]()
 
 ## [Tech Elevator GitLab]()
