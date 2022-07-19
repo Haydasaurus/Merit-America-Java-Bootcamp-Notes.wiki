@@ -11,4 +11,4 @@ Module-2 covers your databases and back end client-server programming.
 # [Module-3](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/tree/main/Bootcamp-OS/Module-3)
 Module-3 covers your front end development, such as HTML, CSS, JavaScript, and React.
  * [Section-1 - Intro to Tools](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/tree/main/Bootcamp-OS/Module-3/1.%20Intro%20to%20Tools)
- * [Section-2 = Web Application Development](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/tree/main/Bootcamp-OS/Module-3/2.%20Web%20Application%20Development)
+ * [Section-2 - Web Application Development](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/tree/main/Bootcamp-OS/Module-3/2.%20Web%20Application%20Development)
