@@ -6,3 +6,6 @@ This wiki is **unofficial** and is in no way supported, maintained, or provided 
  * **Bootcamp OS** - The main site for the learning modules
  * **Tech Elevator GitLab** - The main site for the class repositories and where the homework is uploaded
  * **Learners Portal** - The main site where the weekly assignments are listed
+
+## **Disclaimer!**
+I do **not** represent Merit America, or any of its associated partners. I am just using this for notes and note-taking as I progress though the course. Unauthorized use of the code and information provided here could lead to **severe repercussions** if you are in the Java Development course, as copying code could be construed as **cheating** and/or **plagiarism**. Use your best judgement in using this wiki as it is for instructional and educational use only!
