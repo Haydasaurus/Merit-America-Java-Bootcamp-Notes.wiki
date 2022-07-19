@@ -4,9 +4,9 @@
  * [Module-1 Course Overview](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/wiki/Module-1-Course-Overview)
    * [Module-1 Course Files](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/tree/main/Tech-Elevator/Module-1)
  * [Module-2 Course Overview](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/wiki/Module-2-Course-Overview)
-   * [Module-2 Course Files]()
+   * [Module-2 Course Files](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/tree/main/Tech-Elevator/Module-2)
  * [Module-3 Course Overview]()
-   * [Module-3 Course Files]()
+   * [Module-3 Course Files](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/tree/main/Tech-Elevator/Module-3)
 
 ## [Tech Elevator GitLab]()
  * [Module-1 Exercise Files]()
