@@ -5,6 +5,7 @@ This wiki is **unofficial** and is in no way supported, maintained, or provided 
 ## This wiki covers a few main sections. 
  * **Bootcamp OS** - The main site for the learning modules
  * **Tech Elevator GitLab** - The main site for the class repositories and where the homework is uploaded
+ * **HackerRank Challenges** - Weekly programmer algorithm challenges
  * **Learners Portal** - The main site where the weekly assignments are listed
 
 ## **Disclaimer!**
