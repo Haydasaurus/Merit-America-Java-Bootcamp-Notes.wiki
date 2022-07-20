@@ -25,3 +25,6 @@ Module-1 covers your basic tools and your introduction to programming in Java.
  * [**Exception Handling**](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/tree/main/Bootcamp-OS/Module-1/2.%20Intro%20to%20Programming%20in%20Java/13.%20Exception%20Handling) - Learn how to handle unexpected errors that occur at runtime.
  * [**File I/O Reading**](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/tree/main/Bootcamp-OS/Module-1/2.%20Intro%20to%20Programming%20in%20Java/14.%20File%20IO%20Reading) - Learn how to open files on the hard drive and read content into your program.
  * [**File I/O Writing**](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/tree/main/Bootcamp-OS/Module-1/2.%20Intro%20to%20Programming%20in%20Java/15.%20File%20IO%20Writing) - Learn how to write data from your program into files on the hard drive.
+
+## Exercises
+ * You can find the exercise files for this module [here.](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/tree/main/Tech-Elevator) Exercises are separated by category and then by both the original exercise code and then my finished code.
