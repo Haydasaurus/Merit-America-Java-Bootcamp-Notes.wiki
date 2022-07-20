@@ -16,3 +16,6 @@ Module-3 covers your front end development, from websites to web applications.
  * [**JavaScript Functions**](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/tree/main/Bootcamp-OS/Module-3/2.%20Web%20Application%20Development/06.%20JavaScript%20Functions) - Learn how to write and document named and anonymous JavaScript Functions.
  * [**DOM**](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/tree/main/Bootcamp-OS/Module-3/2.%20Web%20Application%20Development/07.%20DOM) - Learn what the DOM is and how to use it to create dynamic webpages.
  * [**Event Handling**](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/tree/main/Bootcamp-OS/Module-3/2.%20Web%20Application%20Development/08.%20Event%20Handling) - Learn how to enhance user interaction in your web pages with JavaScript event handling.
+
+## Exercises
+You can find the exercise files for this module [here.](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/tree/main/Tech-Elevator/Module-3) Exercises are separated by category and then by both the original exercise code and then my finished code.
