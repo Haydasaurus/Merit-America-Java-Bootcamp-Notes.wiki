@@ -3,9 +3,9 @@
 This wiki is **unofficial** and is in no way supported, maintained, or provided by Merit America or Tech Elevator. It is just a way for me to organize my notes and make it easier for me to reference later on. If this is of any use to you then feel free to take a look around, and let me know of any improvements I can make!
 
 ## This wiki covers a few main sections. 
- * [**Bootcamp OS**](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/tree/main/Bootcamp-OS) - The main site for the learning modules
- * [**Tech Elevator GitLab**](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/tree/main/Tech-Elevator) - The main site for the class repositories and where the homework is uploaded
- * [**HackerRank Challenges**](https://github.com/Haydasaurus/HackerRank-Challenge-Notes/tree/main/Merit%20America%20-%20Weekly%20Algorithm%20Challenges) - Weekly programmer algorithm challenges
+ * [**Bootcamp OS**](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/wiki/Bootcamp-OS) - The main site for the learning modules
+ * [**Tech Elevator GitLab**]() - The main site for the class repositories and where the homework is uploaded
+ * [**HackerRank Challenges**](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/wiki/Weekly-HackerRank-Challanges) - Weekly programmer algorithm challenges
  * [**Learners Portal**]() - The main site where the weekly assignments are listed
 
 ## **Disclaimer!**
