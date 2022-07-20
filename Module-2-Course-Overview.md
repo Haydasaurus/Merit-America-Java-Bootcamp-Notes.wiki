@@ -24,3 +24,6 @@ Module-2 covers your back end databases and server programming in Java and SQL.
  * [**Server-Side APIs (Part 1)**](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/tree/main/Bootcamp-OS/Module-2/2.%20Client-Server%20Programming%20in%20Java/12.%20Server-Side%20APIs%20(Part%201)) - Start building REST APIs with the Spring Framework.
  * [**Server-Side APIs (Part 1)**](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/tree/main/Bootcamp-OS/Module-2/2.%20Client-Server%20Programming%20in%20Java/13.%20Server-Side%20APIs%20(Part%202)) - Learn more about creating fully-featured REST APIs.
  * [**Securing APIs**](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/tree/main/Bootcamp-OS/Module-2/2.%20Client-Server%20Programming%20in%20Java/14.%20Securing%20APIs) - Learn about authentication, authorization, and how to protect your API.
+
+## Exercises
+You can find the exercise files for this module [here.](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/tree/main/Tech-Elevator/Module-2) Exercises are separated by category and then by both the original exercise code and then my finished code.
