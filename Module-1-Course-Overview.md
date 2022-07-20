@@ -27,4 +27,4 @@ Module-1 covers your basic tools and your introduction to programming in Java.
  * [**File I/O Writing**](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/tree/main/Bootcamp-OS/Module-1/2.%20Intro%20to%20Programming%20in%20Java/15.%20File%20IO%20Writing) - Learn how to write data from your program into files on the hard drive.
 
 ## Exercises
- * You can find the exercise files for this module [here.](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/tree/main/Tech-Elevator) Exercises are separated by category and then by both the original exercise code and then my finished code.
+You can find the exercise files for this module [here.](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/tree/main/Tech-Elevator) Exercises are separated by category and then by both the original exercise code and then my finished code.
