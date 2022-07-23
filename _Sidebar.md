@@ -10,7 +10,7 @@
  * [Module-3 Course Overview](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/wiki/Module-3-Course-Overview)
    * [Module-3 Course Files](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/tree/main/Tech-Elevator/Module-3)
 
-## [Tech Elevator GitLab]()
+## [Tech Elevator GitLab](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/tree/main/Tech-Elevator)
  * [Module-1 Exercise Files](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/tree/main/Tech-Elevator/Module-1)
    * [Module-1 Student Exercises](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/tree/main/Tech-Elevator/Module-1/Student-Exercises)
    * [Module-1 Tech Squad Exercises](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/tree/main/Tech-Elevator/Module-1/Tech-Squad)
@@ -40,7 +40,7 @@
  * [Week 21 - Smallest Negative Balance](https://github.com/Haydasaurus/HackerRank-Challenge-Notes/blob/main/Merit%20America%20-%20Weekly%20Algorithm%20Challenges/Week%2021%20Algorithm%20Challenge/Smallest%20Negative%20Balance.md)
  * [Week 23 - Sign-in Sign-Out Logs]()
 
-## [Learners Portal]()
+## [Learners Portal](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/wiki/Learners-Portal)
  * [Module-1 Weekly Assignments]()
    * [Week 00 - Orientation Week]()
    * [Week 01 - Foundations]()
