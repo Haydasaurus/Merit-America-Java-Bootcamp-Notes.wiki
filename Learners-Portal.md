@@ -1,0 +1,1 @@
+# Here is the weekly breakdown of assignments and learning objectives.
