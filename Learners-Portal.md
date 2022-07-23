@@ -15,7 +15,7 @@ For the duration of the program, all of your weekly assignments will be listed h
  * [Week 09]() - Foundations
  * [Week 10]() - Foundations
 
-## [Module-2]() - Databases
+## [Module-2](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/wiki/Module-2-Weekly-Assignments) - Databases
  * [Week 11]() - Immersion I
  * [Week 12]() - Immersion I
  * [Week 13]() - Immersion I
@@ -27,7 +27,7 @@ For the duration of the program, all of your weekly assignments will be listed h
  * [Week 19]() - Immersion I
  * [Week 20]() - Immersion I
 
-## [Module-2]() - Front-End
+## [Module-2](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/wiki/Module-3-Weekly-Assignments) - Front-End
  * [Week 21]() - Immersion II
  * [Week 22]() - Immersion II
  * [Week 23]() - Immersion II
