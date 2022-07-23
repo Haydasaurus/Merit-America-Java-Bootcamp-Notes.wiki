@@ -41,8 +41,8 @@
  * [Week 23 - Sign-in Sign-Out Logs]()
 
 ## [Learners Portal](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/wiki/Learners-Portal)
-* [Week 00 - Orientation Week]()
 * [Module-1 Weekly Assignments](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/wiki/Module-1-Weekly-Assignments)
+   * [Week 00 - Orientation Week]()
    * [Week 01 - Foundations]()
    * [Week 02 - Foundations]()
    * [Week 03 - Foundations]()
