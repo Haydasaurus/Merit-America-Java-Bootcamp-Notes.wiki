@@ -2,9 +2,8 @@
 
 For the duration of the program, all of your weekly assignments will be listed here.  All of the assignments are broken down by calendar week. You are welcome to work ahead in your technical coursework if your schedule allows. However, only the assignments listed under the given week are due by 6 pm each Monday across all time zones. Each assignment is a link. Please click on the link and read the directions and review the resources for each assignment.
 
-### [Orientation Week]()
-
-## [Module-1]() - Back-End
+## [Module-1](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/wiki/Module-1-Weekly-Assignments) - Back-End
+ * [Orientation Week]()
  * [Week 01]() - Foundations
  * [Week 02]() - Foundations
  * [Week 03]() - Foundations
