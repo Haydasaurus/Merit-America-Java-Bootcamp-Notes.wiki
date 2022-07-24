@@ -198,10 +198,10 @@ For your second Tech Squad this week, you are required to complete the following
 >* Add, retrieve, delete, and modify values in a collection 
 >* Iterate over the values of a collection
 
-Complete: [Collections - Part 1](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/tree/main/Bootcamp-OS/Module-1/2.%20Intro%20to%20Programming%20in%20Java/06.%20Collections%20(Part%201)) (~8 hours)
-Complete: [Collections - Part 2](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/tree/main/Bootcamp-OS/Module-1/2.%20Intro%20to%20Programming%20in%20Java/07.%20Collections%20(Part%202)) (~8 hours)
-Watch: [What do software engineers do at work?](https://youtu.be/5kas2jBObUY) (~15 mins)
-Take Notes on Individual Learning Progress (~15mins)
+* Complete: [Collections - Part 1](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/tree/main/Bootcamp-OS/Module-1/2.%20Intro%20to%20Programming%20in%20Java/06.%20Collections%20(Part%201)) (~8 hours)
+* Complete: [Collections - Part 2](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/tree/main/Bootcamp-OS/Module-1/2.%20Intro%20to%20Programming%20in%20Java/07.%20Collections%20(Part%202)) (~8 hours)
+* Watch: [What do software engineers do at work?](https://youtu.be/5kas2jBObUY) (~15 mins)
+* Take Notes on Individual Learning Progress (~15mins)
 
 **Professional Skill Development**
 
