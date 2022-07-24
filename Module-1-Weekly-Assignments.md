@@ -28,6 +28,8 @@ Although this will be a light week, we recommend taking advantage of the time av
 * Watch: [How to submit your first Exercise from GitLab to Tech Elevator](https://drive.google.com/file/d/1P2WngkJduodZWN3YgaHd2yJkjTGseI82/view) (~15 mins)
 * Read: [IntelliJ Configuration](https://docs.google.com/document/d/1yW7M6uqEdou1fk6Jh0Z6YBjpZnh5DCHQ-hJETU0C49A/edit) (~30 mins)
 
+---
+
 # Week 01
 Welcome to Week 1! This is the first "real" week of the program where you will be diving into the curriculum materials in Tech Elevator and tackling your first tutorial and exercise in GitLab.
 
@@ -77,6 +79,8 @@ Start early and code as much as you can this week to reinforce all of the learni
 * Watch: [Plan your Java learning path](https://youtu.be/DC5wtYGQ7XE) (~30 mins)
 * Take Notes on Individual Learning Progress (~15mins)
 
+---
+
 # Week 02
 This week, you will continue building on your Java knowledge with boolean expressions, if/else statements, loops, and arrays. 
 When you're learning a new language, your primary focus is figuring out how to express your thoughts using this new language so you can communicate effectively -- in this case, with a computer, so it executes your logic correctly per your expectations. 
@@ -125,5 +129,89 @@ Start early and code as much as you can this week to reinforce all of the learni
 * Watch: ["What is the Career Path for a Software Engineer?"](https://www.yout-ube.com/watch?v=DGRDinHb9ZU) (~10 mins)
 * Watch: ["4 Trends of Software Developers"](https://www.yout-ube.com/watch?v=bGM-EhHoqj4) (~5 mins)
 
-# Week 03
+---
 
+# Week 03
+While the programs you've written up to now might have been challenging, they have been a bit boring from a user's perspective. This week explores the concept of Command-Line programs so that you can take input from your users and have your program respond or do something with that input!
+
+Java is an Object-Oriented language and you have actually already been working with some objects: Strings! This week, you will get an in-depth look at Objects and will go deeper into Strings and how they can be manipulated, as well as, the performance considerations related to Strings.
+
+All of the information stored in your variables is housed in the computer's memory. You will come to find that not all memory is created equal and different types of memory are used to store different types of data.
+That memory is finite and your programs must operate within the confines of the available memory. You will also learn how the computer manages that memory and the concept of Garbage Collection. For your first Tech Squad this week, you are required to complete the following (including the tutorial):
+* Command-line Programs 
+
+For your second Tech Squad this week, you are required to complete the following (including the tutorial and quiz):
+* Introduction to Objects 
+
+Daily/weekly reflection on your learnings is highly encouraged to determine what you are feeling comfortable with as well as what isn't making as much sense as you'd like. Use this reflection to raise topics during Tech Squads and Technical Small Group Sessions.
+You might also utilize this reflection to create flashcards to help remember the learnings from this week. You might forget some of the details covered this week by the time you get to week 30 and some of these details are the subject of Technical Job Interviews. You can never start preparing too early!
+
+Start early and code as much as you can this week to reinforce all of the learnings. 
+
+**Week 3 is ~18 hours not including squads or study time. Be curious and happy coding!**
+
+**Technical Skill Development**
+>**Learning Objectives**
+>* Accept user input from stdin 
+>* Parse strings into numeric data types 
+>* Understand code-completion features provided by the IDE 
+>* Describe the key features of objects and how they are used by computer programs to model real-world problems 
+>* Explain the difference between objects and classes 
+>* Describe how objects are created and used 
+>* Describe how objects are stored in the computer and how objects are different than primitives 
+>* Use methods of the String class for text processing and manipulation 
+
+* Complete: [Command-line Programs](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/tree/main/Bootcamp-OS/Module-1/2.%20Intro%20to%20Programming%20in%20Java/04.%20Command-Line%20Programs) (~8 hours)
+* Complete: [Introduction to Objects](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/tree/main/Bootcamp-OS/Module-1/2.%20Intro%20to%20Programming%20in%20Java/05.%20Intro%20to%20Objects) (~8 hours)
+* Watch: [Strings and StringBuilder](https://youtu.be/RxeDe6BsTMI) (~30 mins)
+* Watch: [What does a Java Developer do?](https://youtu.be/Us6g8VrOHls) (~15 mins)
+* Take Notes on Individual Learning Progress (~15mins)
+
+**Professional Skill Development**
+>**Learning Objectives**
+>* Identify careers in the software development industry. 
+>* Identify modules in technical curriculum 
+>* Understand current tech industry trends. 
+
+---
+
+# Week 04
+This week moves into a really important topic: Data Structures. So far you have been able to store data in variables and arrays, which is fundamental but can be limiting when solving many problems.
+Different Data Structures provide an elegant way of storing and retrieving data to meet certain needs and they can grow and shrink automatically, unlike an array. Java provides a number of Data Structures via the Collections package and also provides a streamlined way to iterate over the elements stored.
+
+Pay special attention to the Map interface and HashMap class. This is a common data structure that is used to solve many technical interview coding challenges.
+
+For your first Tech Squad this week, you are required to complete the following (including the tutorial and quiz):
+* Collections (Part 1) 
+
+For your second Tech Squad this week, you are required to complete the following (including the tutorial and quiz):
+* Collections (Part 2)
+
+**Week 4 is ~18 hours not including squads or study time. Happy coding!**
+
+**Technical Skill Development**
+>**Learning Objectives**
+>* Become familiar with the commonly used collections classes from the standard library 
+>* Choose between a List, Stack, Queue, Set, or Map for modeling real-world data 
+>* Describe the differences between a List and an array 
+>* Declare and instantiate instances of List and Map 
+>* Add, retrieve, delete, and modify values in a collection 
+>* Iterate over the values of a collection
+
+Complete: [Collections - Part 1](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/tree/main/Bootcamp-OS/Module-1/2.%20Intro%20to%20Programming%20in%20Java/06.%20Collections%20(Part%201)) (~8 hours)
+Complete: [Collections - Part 2](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/tree/main/Bootcamp-OS/Module-1/2.%20Intro%20to%20Programming%20in%20Java/07.%20Collections%20(Part%202)) (~8 hours)
+Watch: [What do software engineers do at work?](https://youtu.be/5kas2jBObUY) (~15 mins)
+Take Notes on Individual Learning Progress (~15mins)
+
+**Professional Skill Development**
+
+>**Learning Objectives**
+>
+>**Written Communications (Email & Slack)**
+>* Differentiate between mediums of professional written communications (i.e., Slack, Email, Zoom, etc.) and the associated communication strategies/standards
+>* Compose a professional email and other mediums of written communication adhering to professional communication standards
+>* Assess and critique emails/written communication to result in professional email standards
+
+---
+
+# Week 05
