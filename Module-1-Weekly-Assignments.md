@@ -204,7 +204,6 @@ For your second Tech Squad this week, you are required to complete the following
 * Take Notes on Individual Learning Progress (~15mins)
 
 **Professional Skill Development**
-
 >**Learning Objectives**
 >
 >**Written Communications (Email & Slack)**
@@ -215,3 +214,56 @@ For your second Tech Squad this week, you are required to complete the following
 ---
 
 # Week 05
+Pair Programming builds on the concept of "two heads are better than one" and is not only a great productivity technique that has been embraced by many Software Engineering teams, it is a great learning tool.
+On the one hand, you will have both the opportunity to teach some concepts to your partner and you will also learn from your partner as you each will have gained different strengths with the material you have learned over the past few weeks.
+On the other hand, it is a growth opportunity to work as a team (and it has its challenges, both logistical and philosophical) and you will be able to discuss this experience during job interviews. 
+
+Start early and utilize your program resources to overcome any challenges you may face. 
+
+You are encouraged to take some downtime this week to allow your subconscious mind to naturally reflect on what you've learned and accomplished these past few weeks.
+But if you're bored (and excited about the program), you might consider consciously reviewing the learnings from the past weeks and reflect on them. Hopefully, you've been creating flashcards and you can use this time to study those (or create them if you haven't done so already).
+You might even code a program of your choice to test and reinforce the learnings (there are lots of project ideas online if you don't have a personal problem you'd like to solve).
+Depending on your time and ambition, you might even work ahead into next week's material. None of this is required, we do want you refreshed and ready for the weeks ahead because they will get a bit busier as we close out this first module. 
+
+**Week 5 is ~18 hours not including squads or study time.** Happy coding!
+
+**Technical Skill Development**
+>**Learning Objectives**
+>* List the benefits of Pair Programming 
+>* Describe how to Pair Program
+
+Watch: [Pair Programming](https://youtu.be/vgkahOzFH2Q) (~15 mins)
+Watch: [How to Pair Program](https://youtu.be/YhV4TaZaB84) (~15 mins)
+Read: [Pair Programming Styles](https://tuple.app/pair-programming-guide/styles) (~30 mins)
+Watch: [How to Fork the Pair Programming Assignment and Collaborate with your Partner](https://drive.google.com/file/d/1hOh3V6H-EOyu4PyWdKxdTueDt0BzKwrX/view) (~5 mins)
+Review: [Pair Programming How To Guide and Professional Communication](https://docs.google.com/document/d/1FbWxPCYv9P_D7euimuU_3VJkh5RD7e4OLBHFeYsX_es/view) (~30 mins)
+Complete: [Pair Programming Assignment #1](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/tree/main/Tech-Elevator/Module-1/Projects/Beginning-Code/module-1_pair_programming_1/exercise) (~8 hours)
+Take Notes on Individual Learning Progress (~15mins)
+
+**Professional Skill Development**
+>**Learning Objectives**
+>* Understand the meaning and practical implications of transferable skills.
+
+* Watch: ["Transferable Skills"](https://www.yout-ube.com/watch?v=QwzGD-g-tvQ) (~5 mins)
+* Watch: ["5 Essential Soft Skills Every Software Engineers Need to Know"](https://www.yout-ube.com/watch?v=7GzeFZDXfiM) (~15 mins)
+* Read: ["Soft Skills for Developers"](https://pointjupiter.com/soft-skills-software-developer-need-ultimate-guide/) (~15 mins)
+
+---
+
+# Week 06
+Since week 1 it has been discussed that Java is an Object-Oriented Programming (OOP) Language and you have been introduced to a number of different Classes that are provided by the Java libraries (e.g. Strings and the various Collections classes).
+This week you will learn how to write your own classes and methods and learn the Object-Oriented Programming Principles to guide you in designing your classes and methods.
+If you refer back to an earlier article about "clean code", you should hopefully be moving in the right direction by utilizing classes and methods to separate and re-use logic.
+
+You will also be introduced to the concept of Inheritance to further build upon the various relationships different classes can have with each other. We will build upon Inheritance next week as well, so make sure you are taking the time to really understand the what, why, where, and how as it relates to Inheritance.
+
+For your first Tech Squad this week, you are required to complete the following (including the tutorial and quiz):
+* Classes and Encapsulation
+
+For your second Tech Squad this week, you are required to complete the following (including the tutorial and quiz):
+* Inheritance 
+
+OOP is a core competency of Software Developers and you can definitely expect to be quizzed on these topics during a Technical Job Interview. You are highly encouraged to take notes and create flash cards to aid your preparation for technical interviews.
+
+**Week 6 is ~20 hours not including squads or study time.** Happy coding!
+
