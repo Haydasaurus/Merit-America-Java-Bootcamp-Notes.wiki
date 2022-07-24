@@ -232,13 +232,13 @@ Depending on your time and ambition, you might even work ahead into next week's 
 >* List the benefits of Pair Programming 
 >* Describe how to Pair Program
 
-Watch: [Pair Programming](https://youtu.be/vgkahOzFH2Q) (~15 mins)
-Watch: [How to Pair Program](https://youtu.be/YhV4TaZaB84) (~15 mins)
-Read: [Pair Programming Styles](https://tuple.app/pair-programming-guide/styles) (~30 mins)
-Watch: [How to Fork the Pair Programming Assignment and Collaborate with your Partner](https://drive.google.com/file/d/1hOh3V6H-EOyu4PyWdKxdTueDt0BzKwrX/view) (~5 mins)
-Review: [Pair Programming How To Guide and Professional Communication](https://docs.google.com/document/d/1FbWxPCYv9P_D7euimuU_3VJkh5RD7e4OLBHFeYsX_es/view) (~30 mins)
-Complete: [Pair Programming Assignment #1](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/tree/main/Tech-Elevator/Module-1/Projects/Beginning-Code/module-1_pair_programming_1/exercise) (~8 hours)
-Take Notes on Individual Learning Progress (~15mins)
+* Watch: [Pair Programming](https://youtu.be/vgkahOzFH2Q) (~15 mins)
+* Watch: [How to Pair Program](https://youtu.be/YhV4TaZaB84) (~15 mins)
+* Read: [Pair Programming Styles](https://tuple.app/pair-programming-guide/styles) (~30 mins)
+* Watch: [How to Fork the Pair Programming Assignment and Collaborate with your Partner](https://drive.google.com/file/d/1hOh3V6H-EOyu4PyWdKxdTueDt0BzKwrX/view) (~5 mins)
+* Review: [Pair Programming How To Guide and Professional Communication](https://docs.google.com/document/d/1FbWxPCYv9P_D7euimuU_3VJkh5RD7e4OLBHFeYsX_es/view) (~30 mins)
+* Complete: [Pair Programming Assignment #1](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/tree/main/Tech-Elevator/Module-1/Projects/Beginning-Code/module-1_pair_programming_1/exercise) (~8 hours)
+* Take Notes on Individual Learning Progress (~15mins)
 
 **Professional Skill Development**
 >**Learning Objectives**
