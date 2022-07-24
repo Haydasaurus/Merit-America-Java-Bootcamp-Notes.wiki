@@ -108,9 +108,10 @@ Start early and code as much as you can this week to reinforce all of the learni
 >* Use for loops for iterative logic including sequentially processing values in an array 
 >* Increment and decrement values using shorthand assignment
 
-* Complete: Logical Branching (~8 hours)
-* Complete: Loops and Arrays (~8 hours)
-* Read: 10 Tips to Keep Your Code More Clean (~30 mins)
+* Complete: [Logical Branching](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/tree/main/Bootcamp-OS/Module-1/2.%20Intro%20to%20Programming%20in%20Java/02.%20Logical%20Branching) (~8 hours)
+* Complete: [Loops and Arrays](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/tree/main/Bootcamp-OS/Module-1/2.%20Intro%20to%20Programming%20in%20Java/03.%20Loops%20and%20Arrays) (~8 hours)
+* Read: [10 Tips to Keep Your Code More Clean](https://www.javatpoint.com/Garbage-Collection) (~30 mins)
+* Watch: [What does a Java Developer do?](https://youtu.be/Us6g8VrOHls) (~15 mins)
 * Take Notes on Individual Learning Progress (~15mins)
 
 **Professional Skill Development**
