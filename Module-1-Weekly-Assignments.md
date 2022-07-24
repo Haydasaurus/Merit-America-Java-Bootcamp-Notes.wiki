@@ -7,7 +7,7 @@ You are encouraged to become familiar with the command line. This is not just fo
 
 Although this will be a light week, we recommend taking advantage of the time available to meet your coaches and peers and get into good habits with taking notes, creating flashcards, and journaling your learning.
 
-**Orientation week is ~10 hours not including events. Happy Coding!**
+**Orientation week is ~10 hours. Happy Coding!**
 
 **Technical Skill Development**
 >**Learning Objectives**
@@ -78,4 +78,51 @@ Start early and code as much as you can this week to reinforce all of the learni
 * Take Notes on Individual Learning Progress (~15mins)
 
 # Week 02
+This week, you will continue building on your Java knowledge with boolean expressions, if/else statements, loops, and arrays. 
+When you're learning a new language, your primary focus is figuring out how to express your thoughts using this new language so you can communicate effectively -- in this case, with a computer, so it executes your logic correctly per your expectations. 
+
+But the computer may not be the only audience of your code. Your peers may want to review your code to learn how you completed an assignment and your trainers may also need to review your code to help you debug an issue. In the future, it will be your teammates and managers. 
+This is why it's important to write clean code that is easily understood by other humans. Practice writing clean code using the tips provided this week. 
+
+For your first Tech Squad this week, you are required to complete the following (including the tutorial and quiz): 
+* Logical Branching 
+
+For your second Tech Squad this week, you are required to complete the following (including the tutorial and quiz): 
+* Loops and Arrays 
+
+Daily/weekly reflection on your learnings is highly encouraged so you can determine what you are feeling comfortable with as well as what isn't making as much sense as you'd like. Use this reflection to raise topics during Tech Squads and Technical Small Group Sessions. 
+You might also utilize this reflection to create flashcards to help remember the learnings from this week. You might forget some of the details covered this week by the time you get to week 30 and some of these details are the subject of Technical Job Interviews. You can never start preparing too early! 
+
+Start early and code as much as you can this week to reinforce all of the learnings. 
+
+**Week 2 is ~19 hours not including squads or study time. Be persistent and happy coding!**
+
+**Technical Skill Development**
+>**Learning Objectives**
+>* Build boolean expressions using arithmetic, comparison, and logical operators 
+>* Write conditional code using boolean expressions 
+>* Read and understand complex code expressions 
+>* Understand the use and implications of code blocks and variable scope 
+>* Declare an array 
+>* Get and set the values of array elements 
+>* Use for loops for iterative logic including sequentially processing values in an array 
+>* Increment and decrement values using shorthand assignment
+
+* Complete: Logical Branching (~8 hours)
+* Complete: Loops and Arrays (~8 hours)
+* Read: 10 Tips to Keep Your Code More Clean (~30 mins)
+* Take Notes on Individual Learning Progress (~15mins)
+
+**Professional Skill Development**
+>**Learning Objectives**
+>
+>**Welcome to the World of Software Development**
+>* Gain a basic understanding of the software development industry. 
+>* Identify common trends including salary ranges, job titles, and career paths
+
+* Watch ["Different Career Paths for Software Engineers"](https://www.yout-ube.com/watch?v=fuK2ReAr2o4) (~10 mins)
+* Watch: ["What is the Career Path for a Software Engineer?"](https://www.yout-ube.com/watch?v=DGRDinHb9ZU) (~10 mins)
+* Watch: ["4 Trends of Software Developers"](https://www.yout-ube.com/watch?v=bGM-EhHoqj4) (~5 mins)
+
+# Week 03
 
