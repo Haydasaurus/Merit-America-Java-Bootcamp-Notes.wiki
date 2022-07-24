@@ -282,3 +282,63 @@ OOP is a core competency of Software Developers and you can definitely expect to
 
 **Week 6 is ~20 hours not including squads or study time.** Happy coding!
 
+---
+
+# Week 07
+This week goes deeper into OOP concepts with a focus on Polymorphism. You will also be introduced to the concept of Interfaces and Abstract Classes as a more advanced (and widely used) means of accomplishing inheritance and polymorphism. These are core OOP competencies and you will likely be quizzed on these topics during Technical Job interviews, so take notes, create flashcards, and try your hand at explaining these concepts to your trainers and peers to confirm your understanding.
+
+You will also be introduced to Unit Testing. You have already been exposed to unit tests since that is how your exercises have been evaluated so far: bypassing the provided unit tests! You are encouraged to refer back to the earlier tutorials and exercises to review how those unit tests were developed and hopefully they make more sense with the information you will learn this week. You are also encouraged to write your own test cases to put your knowledge to use.
+
+You will also be working with your partner on your second Pair Programming assignment this week. Start early since you will be balancing other learnings at the same time. This Pair Programming assignment is based on last week's material so you do not have to complete this week's learnings in order to start on it. So I'll say it again, start early so you can finish on time and utilize your Technical Small Group Session and Slack for support if you get stuck.
+
+For your first Tech Squad this week, you are required to complete the following (including the tutorial and quiz):
+* Polymorphism 
+
+For your second Tech Squad this week, you are required to complete the following:
+* Managing Inheritance
+
+**Happy coding!**
+
+---
+
+# Week 08
+This is the last week of the Tech Elevator Java materials for this first of three modules on Full Stack Software Development before wrapping up with this module's Capstone project!
+ 
+The main topics of this week are focused on error handling and persisting data to the file system. You might have seen some errors when running your earlier Java programs, like ArrayIndexOutOfBoundsException, and you've probably relied on if statements to ensure you're getting the correct results/behavior in your programs. You might have also noticed that when your programs end, the data in your variables all disappear. Imagine if when you restarted your phone and all of your contacts, text messages, and apps disappeared!
+
+This week you will learn about Java's approach to error handling called Exceptions and how to "catch" exceptions so that your programs can handle errors gracefully. You will also learn how to read and write data to/from files so that your programs can persist data when they end so that your data doesn't disappear. There are of course other uses for reading and writing to files: sharing data from your program with other programs (or other instances of your program... think Microsoft Word: you can write a document, save it to a .docx file and share it with someone else who can then open that file in their installation of Microsoft Word).
+
+You will also be working with your partner on your third Pair Programming assignment this week. Start early since you will be balancing other learnings at the same time. This Pair Programming assignment is based on last week's material so you do not have to complete this week's learnings in order to start on it. So I'll say it again, start early so you can finish on time and utilize your Technical Small Group Session and Slack for support if you get stuck.
+
+For your first Tech Squad this week, you are required to complete the following:
+* Exception Handling 
+
+For your second Tech Squad this week, you are required to complete the following (including the tutorial and quiz):
+* File I/O Reading (you can start this one early since the Exception Handling unit is fairly short)
+* File IO Writing
+
+**Week 8 is ~24 hours not including squads or study time.** Happy coding!
+
+---
+
+# Week 09
+Congratulations, you have now completed most of the curriculum materials for the foundational Java portion of this program! This week and next you will be putting everything you've learned together with your fourth Pair Programming assignment and your Capstone project!
+
+While you have all week to complete your Pair Programming assignment, we recommend getting it done within the first half of this week so you can focus on the larger Capstone project.
+
+**Week 9 is ~22 hours not including squads or study time.**  Happy coding!
+
+---
+
+# Week 10
+This week you'll primarily be wrapping up your Capstone project. Hopefully, you've already made some progress last week and have some momentum going to complete it as early this week as possible to take a bit of a break before you get into the next module next week!
+ 
+Now that you've had a few opportunities to work with a partner, you might have noticed that you each have a unique way of thinking as well as a unique style of writing code. While we encourage you to always be your authentic self, your code should follow some standards so it looks and reads more uniformly.
+Hopefully, you'll appreciate having some Java standards that you and your partner can adhere to after your Pair Programming and Capstone experiences!
+
+You'll also be introduced to a concept called Recursion. Recursive methods are methods that call themselves and can be used to elegantly solve certain problems.
+They are confusing at first to get your head around from both the perspective of writing your own recursive code as well as reading and interpreting someone else's recursive code. Focus on the Capstone this week, but do take some time to watch these videos on recursion so that you're familiar with the concept.
+In a future week, we'll be revisiting Data Structures and you'll get to learn about a recursive data structure called the Linked List.
+
+**Week 10 is ~21 hours not including squads or study time.**  Happy coding and we'll see you in the next module!
+
