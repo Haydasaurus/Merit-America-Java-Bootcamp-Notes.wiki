@@ -282,6 +282,39 @@ OOP is a core competency of Software Developers and you can definitely expect to
 
 **Week 6 is ~20 hours not including squads or study time.** Happy coding!
 
+**Technical Skill Development**
+>**Learning Objectives**
+>* Declare a new class 
+>* Describe the object oriented principle of Encapsulation 
+>* Identify the key elements of a class declaration (name, member variables, constructors, methods) 
+>* Identify the components of a method signature 
+>* Declare a method 
+>* Declare a constructor 
+>* Use the private and public access modifiers appropriately to hide or expose elements of a class 
+>* Describe the purpose and use of inheritance in an Object Oriented Programming language 
+>* Define and use superclasses and subclasses in an inheritance hierarchy 
+>* Identify superclasses and subclasses from viewing source code 
+>* Define an IS-A relationship in reference to inheritance 
+>* Define what overriding means in the context of inheritance 
+>* Describe what is being inherited 
+>* Describe how access modifiers work in an inheritance relationship 
+>* Utilize superclass constructors in a subclass 
+>* Explain autoboxing and unboxing
+
+* Complete: [Classes and Encapsulation](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/tree/main/Bootcamp-OS/Module-1/2.%20Intro%20to%20Programming%20in%20Java/08.%20Classes%20and%20Encapsulation) (~8 hours)
+* Complete: [Inheritance](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/tree/main/Bootcamp-OS/Module-1/2.%20Intro%20to%20Programming%20in%20Java/09.%20Inheritance) (~8 hours)
+* Watch: [What is Autoboxing and Unboxing in Java?](https://youtu.be/VbMWqfEtbMo) (~15 mins)
+* Watch: [13 Types of Software Developers](https://youtu.be/_9ZS6q4996g) (~15 mins)
+* Take Notes on Individual Learning Progress (~15mins)
+
+**Professional Skill Development**
+>**Learning Objectives**
+>
+>**Written Communications (Email & Slack)**
+>* Understand the meaning and practical implications of transferrable skills
+>* Identify commonly valued soft skills among software developers
+>* Identify personal strengths and skills
+
 ---
 
 # Week 07
@@ -298,6 +331,37 @@ For your second Tech Squad this week, you are required to complete the following
 * Managing Inheritance
 
 **Happy coding!**
+
+**Technical Skill Development**
+>**Learning Objectives**
+>* Explain the concept of polymorphism and how it is useful 
+>* Demonstrate an understanding of where inheritance can assist in writing polymorphic code 
+>* State the purpose of interfaces and how they are used 
+>* Use polymorphism through inheritance using IS-A relationships 
+>* Use polymorphism through interfaces using CAN-DO relationships 
+>* Give examples of interfaces from the Java standard library (e.g. Collections) 
+>* Define and use abstract classes and methods 
+>* Describe the difference between an Interface and an Abstract Class 
+>* Know why and what kinds of tests are used in software development 
+>* Know how to structure a unit test - arrange, act, and assert 
+>* Understand how to write a unit test using JUnit
+
+* Complete: [Polymorphism](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/tree/main/Bootcamp-OS/Module-1/2.%20Intro%20to%20Programming%20in%20Java/10.%20Polymorphism) (~8 hours)
+* Complete: [Managing Inheritance](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/tree/main/Bootcamp-OS/Module-1/2.%20Intro%20to%20Programming%20in%20Java/11.%20Managing%20Inheritance) (~8 hours)
+* Watch: [Abstract Classes and interfaces](https://youtu.be/2aQ9Y7bumts) (~15mins)
+* Complete: [Unit Testing](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/tree/main/Bootcamp-OS/Module-1/2.%20Intro%20to%20Programming%20in%20Java/12.%20Unit%20Testing) (~4 hours)
+* Complete: [Pair Programming Assignment #2](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/tree/main/Tech-Elevator/Module-1/Projects/Beginning-Code/module-1_pair_programming_2/exercise) (~8 hours)
+* Take Notes on Individual Learning Progress (~15mins)
+
+**Professional Skill Development**
+>**Learning Objectives**
+>
+>**Professional Introductions**
+>* Describe the purpose and goals of a professional introduction
+>* Distinguish between the content, goals, and delivery styles of professional and social introductions
+>* Craft in writing an engaging and focused professional introduction leveraging the present-past-future framework, outlining key points instead of producing a script to memorize
+
+* [Learn about Professional Introductions](https://www.themuse.com/advice/tell-me-about-yourself-interview-question-answer-examples#:~:text=A%20Simple%20Formula%20for%20Answering%20%E2%80%9CTell%20Me%20About%20Yourself%E2%80%9D,-Lily%20Zhang%2C%20Manager&text=Present%3A%20Talk%20a%20little%20bit,company%20you're%20applying%20for.) (~1 hour)
 
 ---
 
@@ -319,6 +383,34 @@ For your second Tech Squad this week, you are required to complete the following
 
 **Week 8 is ~24 hours not including squads or study time.** Happy coding!
 
+**Technical Skill Development**
+>**Learning Objectives**
+>* Throw exceptions from code to delegate errors to code that can handle it 
+>* Describe scenarios where code can't handle an error it has found and where code can handle an error triggered in another part of the application 
+>* Explain the parts and uses of the `try-catch-finally` block 
+>* Create custom exceptions for control flow and error handling in specialized code
+>* Write tests to test proper exception handling and throwing  
+>* Open a file for reading and read line by line  
+>* Use `try-with-resources` to properly open and close a file handle 
+>* Open a file for writing 
+>* Handle errors in file reading and writing properly 
+>* Write tests around file IO errors and processing code 
+>* Explain serialization
+
+* Complete: Exception Handling](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/tree/main/Bootcamp-OS/Module-1/2.%20Intro%20to%20Programming%20in%20Java/13.%20Exception%20Handling) (~2 hours)
+* Complete: File I/O Reading](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/tree/main/Bootcamp-OS/Module-1/2.%20Intro%20to%20Programming%20in%20Java/14.%20File%20IO%20Reading) (~6 hours)
+* Complete: File I/O Writing](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/tree/main/Bootcamp-OS/Module-1/2.%20Intro%20to%20Programming%20in%20Java/15.%20File%20IO%20Writing) (~4 hours)
+* Complete: Pair Programming Assignment #3](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/tree/main/Tech-Elevator/Module-1/Projects/Beginning-Code/module-1_pair_programming_3/exercise) (~8 hours)
+* Take Notes on Individual Learning Progress (~15 mins)
+
+**Professional Skill Development**
+>**Learning Objectives**
+>
+>**Professional Introductions**
+>* Verbally deliver an engaging and focused 30sec-1min professional introduction following the present-past-future framework
+>* Deliver a flexed or modified professional introduction tailored to the audience and goals of the interaction (e.g., interview, networking)
+>* Written Communications Including Email
+
 ---
 
 # Week 09
@@ -327,6 +419,15 @@ Congratulations, you have now completed most of the curriculum materials for the
 While you have all week to complete your Pair Programming assignment, we recommend getting it done within the first half of this week so you can focus on the larger Capstone project.
 
 **Week 9 is ~22 hours not including squads or study time.**  Happy coding!
+
+**Technical Skill Development**
+>**Learning Objectives**
+>* Explain what it means to say that Java uses "pass by value"
+
+* [Watch: Is Java "pass by value" or "pass by reference"?](https://youtu.be/2QGQK18lzt8) (~15 mins)
+* [Complete: Pair Programming Assignment #4](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/tree/main/Tech-Elevator/Module-1/Projects/Beginning-Code/module-1_pair_programming_4/exercise) (~8 hours)
+* [Start: Module 1 Capstone](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/tree/main/Tech-Elevator/Module-1/Projects/Beginning-Code/module-1_capstone/capstone) (~10 hours)
+* Take Notes on Individual Learning Progress (~15 mins)
 
 ---
 
@@ -342,3 +443,28 @@ In a future week, we'll be revisiting Data Structures and you'll get to learn ab
 
 **Week 10 is ~21 hours not including squads or study time.**  Happy coding and we'll see you in the next module!
 
+**Technical Skill Development**
+>**Learning Objectives**
+>* Explain what coding standards are and why they are important 
+>* Explain what recursion is 
+>* Demonstrate how to trace a recursive program using the function stack
+
+* Read: [A short summary of Java code best practices](https://rhamedy.medium.com/a-short-summary-of-java-coding-best-practices-31283d0167d3) (~15 mins)
+* Complete: [Module 1 Capstone](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/tree/main/Tech-Elevator/Module-1/Projects/Beginning-Code/module-1_capstone/capstone) (~16 hours)
+* Watch: [What is recursion?](https://youtu.be/YZcO_jRhvxs) (~15 mins)
+* Watch: [Algorithms: Recursion](https://youtu.be/KEEKn7Me-ms) (~15 mins)
+* Watch: [The Function Stack and Recursion](https://youtu.be/jRcll9qY6b0) (~15 mins)
+* Watch: [Recursion in Java](https://youtu.be/PORo1ut9kMs) (~15 mins)
+* Watch: [How to understand any recursive code](https://youtu.be/B3U6LExgevE) (~15 mins)
+* Take Notes on Individual Learning Progress (~15 mins)
+
+**Professional Skill Development**
+>**Learning Objectives**
+>
+>**Resumes**
+>* Learners will be able to recall information from Big Interview Curriculum and Resume Guidelines
+>* Explain how to flex the STAR method for resumes focusing on Action and Result
+>* Utilize the flexed STAR method (emphasis on Action and Result) to construct effective bullet points
+>* Learners will be able to critique their own and others' resumes and identify the differences between a poorly constructed and high-quality resume 
+
+* [Complete Resume Course on Big Interview]() (~1 hour) - Need to upload (Empty Link)
