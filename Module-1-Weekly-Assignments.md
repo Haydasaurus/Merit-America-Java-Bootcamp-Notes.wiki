@@ -16,7 +16,6 @@ Although this will be a light week, we recommend taking advantage of the time av
 >* Explain the correct way to ask for technical help
 >* Explain the expectations for 4:1 and Technical Squad sessions
 
-* Complete: Aptitude Test (~1.5 hours)
 * Complete: [Software installation](https://docs.google.com/document/d/1mv5T6svX3dYBvQTrykclMnXNgnrg3zjjVw1xVx_4O7k/preview) (~4 hours)
 * Watch: [Git Tutorial Part 1: What is Version Control?](https://youtu.be/9GKpbI1siow) (~10 mins)
 * Watch: [Git Tutorial Part 2: Vocab (Repo, Staging, Commit, Push, Pull)](https://youtu.be/n-p1RUmdl9M) (~15 mins)
@@ -29,11 +28,54 @@ Although this will be a light week, we recommend taking advantage of the time av
 * Watch: [How to submit your first Exercise from GitLab to Tech Elevator](https://drive.google.com/file/d/1P2WngkJduodZWN3YgaHd2yJkjTGseI82/view) (~15 mins)
 * Read: [IntelliJ Configuration](https://docs.google.com/document/d/1yW7M6uqEdou1fk6Jh0Z6YBjpZnh5DCHQ-hJETU0C49A/edit) (~30 mins)
 
-**Administrative Requirements**
-* Read: [Review the Learner Handbook](https://docs.google.com/document/d/13ckU0lPC01ri5sU5VXTtit5F4ma0TG7OXUmJUWTfs9M/view) (~1 hour)
-* Read: [Review how to join a Zoom meeting](https://support.zoom.us/hc/en-us/articles/201362193-How-Do-I-Join-A-Meeting-) (~2 mins)
-* Watch: [Google Calendar Training on YouTube](https://www.yout-ube.com/watch?v=1EjJ55BODn0) (~30 mins)
-* Watch: [Google Drive/Docs Training on on YouTube](https://www.yout-ube.com/watch?v=ln8x_dfdwks&ab_channel=AnsonAlexander) (~30 mins)
-* Watch: [Merit America Alumni share their outcomes post-program](https://vimeo.com/545327946) (~2 mins)
-
 # Week 01
+Welcome to Week 1! This is the first "real" week of the program where you will be diving into the curriculum materials in Tech Elevator and tackling your first tutorial and exercise in GitLab.
+
+Last week, you downloaded and installed some of the tools you'll be using in this program (IntelliJ and Git). The first half of this week is to introduce you to those tools and how to use them so you can follow along with the course materials and successfully submit your exercises.
+The second half of the week will start to get into some introductory Java topics on data types, variables, and expressions where you'll actually write some of your first Java code.
+
+You will have (2) Tech Squads this week (and every week moving forward) that have required pre-work.
+
+For your first Tech Squad session, you must complete the following in advance:
+* File System and Command Line
+* Git
+* Java
+* IntelliJ
+* Compiling and Running Java programs on the command line
+* Understand the Differences between JVM vs JRE vs JDK
+
+For your second Tech Squad session, you must complete the following in advance (all reading materials, the quiz, and the tutorial):
+* Variables and Data Types 
+
+Daily/weekly reflection on your learnings is highly encouraged so you can determine what you are feeling comfortable with as well as what isn't making as much sense as you'd like. Use this reflection to raise topics during Tech Squads and Technical Small Group Sessions.
+
+You might also utilize this reflection to create flashcards to help remember the learnings from this week. You might forget some of the details covered this week by the time you get to week 30 and some of these details are the subject of Technical Job Interviews. You can never start preparing too early!
+
+Start early and code as much as you can this week to reinforce all of the learnings.
+
+**Week 1 is ~20 hours not including squads or study time. Be patient and happy coding!**
+
+**Technical Skill Development**
+>**Learning Objectives**
+>* Run common command-line commands to navigate the file system 
+>* Learn about version control using Git
+>* Understand the difference between source code, bytecode, JVM, and JDK
+>* Know how to perform common tasks with IntelliJ
+>* Declare and assign values to variables
+>* Write arithmetic expressions and understand how they are evaluated in code
+>* Identify the right primitive datatypes to model data in a real-world domain
+>* Understand and use casting
+
+* Complete: [File System and Command Line](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/tree/main/Bootcamp-OS/Module-1/1.%20Intro%20to%20Tools/3.%20File%20System%20and%20Command%20Line) (~2 hours)
+* Complete: [Git](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/tree/main/Bootcamp-OS/Module-1/1.%20Intro%20to%20Tools/4.%20Git) (~2 hours)
+* Complete: [Java](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/tree/main/Bootcamp-OS/Module-1/1.%20Intro%20to%20Tools/5.%20Java) (~2 hours)
+* Complete: [IntelliJ](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/tree/main/Bootcamp-OS/Module-1/1.%20Intro%20to%20Tools/6.%20IntelliJ) (~2 hours)
+* Read: [Using money to help learn decimal numbers](https://www.smartick.com/blog/math/number-operations-in-base-ten/decimals/decimal-numbers-money/) (~25 mins)
+* Watch: [Compiling and Running Java programs on the command line](https://youtu.be/06m-6zurE8s) (~15 mins)
+* Watch: [Understand the Differences between JVM vs. JRE vs. JDK](https://youtu.be/nN8vh7xXKJs) (~15 mins)
+* Complete: [Variables and Data Types](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/tree/main/Bootcamp-OS/Module-1/2.%20Intro%20to%20Programming%20in%20Java/01.%20Variables%20and%20Data%20Types) (~8 hours)
+* Watch: [Plan your Java learning path](https://youtu.be/DC5wtYGQ7XE) (~30 mins)
+* Take Notes on Individual Learning Progress (~15mins)
+
+# Week 02
+
