@@ -1,1 +1,61 @@
 # Module-2 Weekly Assignments
+* [Week 11 - Foundations](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/wiki/Module-2-Weekly-Assignments#week-11)
+* [Week 12 - Foundations](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/wiki/Module-2-Weekly-Assignments#week-12)
+* [Week 13 - Foundations](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/wiki/Module-2-Weekly-Assignments#week-13)
+* [Week 14 - Foundations](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/wiki/Module-2-Weekly-Assignments#week-14)
+* [Week 15 - Foundations](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/wiki/Module-2-Weekly-Assignments#week-15)
+* [Week 16 - Foundations](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/wiki/Module-2-Weekly-Assignments#week-16)
+* [Week 17 - Foundations](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/wiki/Module-2-Weekly-Assignments#week-17)
+* [Week 18 - Foundations](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/wiki/Module-2-Weekly-Assignments#week-18)
+* [Week 19 - Foundations](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/wiki/Module-2-Weekly-Assignments#week-19)
+
+---
+
+# Week 11
+So far, you have stored data in memory in variables/arrays as well as various Collections (aka Data Structures) like ArrayLists and HashMaps. We have also seen the ability to persist this data to a file so it can be saved and loaded between program restarts.
+
+Databases are another place we can persist data outside of our programs so that the data will still be there between program restarts. Databases offer quite a bit more power in terms of performance and expressing relationships between data to both store and retrieve that data. Databases offer a complementary language to storing and retrieving data called the Structured Query Language (SQL).
+
+SQL allows you to manipulate the data while retrieving it in order to reduce the amount of data manipulation you have to do in Java. Sure you could get a list of sales data from your database and then use a Java loop to calculate the sum, but with SQL, you can get the sum at the same time you're retrieving the data which saves you time once you get the data in your Java application.
+
+Handling data in our applications is great, but there is an endless amount of analysis that can be done on that data and it would be quite expensive to have to utilize a Java developer to visualize that data each time. As a result, there is another category of software called Data Analytics software that is primarily used by Data Scientists.
+
+Finally, during Module 1, you learned a number of programming skills that probably have you looking at software you see in the world a bit differently (e.g. Yelp, Uber, or DoorDash) and thinking "how can I create this myself using Java"? Well, you are encouraged to think about databases the same way... how would you create PostgreSQL? We're going to touch upon some more advanced Java topics this week (and throughout the remainder of this program) that provide the building blocks and insights of how databases work under the hood.
+
+For your first Tech Squad this week, you are required to complete the following (including the tutorial and quiz):
+* PostgreSQL
+* Intro to databases 
+
+For your second Tech Squad this week, you are required to complete the following (including the tutorial and quiz):
+* Ordering, limiting, and grouping 
+
+Be sure you have installed PostgreSQL and Postman as well as accepted the invitations to BootcampOS and GitLab so you're ready to tackle all of Module 2.
+
+Happy querying!
+
+**Technical Skill Development**
+>**Learning Objectives**
+>* Define primary and foreign keys and explain how they are used in a relational database 
+>* Define common database relationships, like one-to-many, many-to-many, and one-to-one 
+>* Create statements that use the JOIN clause to select data from more than one table 
+>* Describe the use of INNER JOIN, OUTER JOIN, RIGHT JOIN, and LEFT JOIN 
+>* Use subqueries to select information from more than one table 
+>* Use an INSERT statement to add a row to a database 
+>* Use an UPDATE statement to modify a row in a database 
+>* Use a DELETE statement to delete rows from a database 
+>* Use transactions to group statements into atomic operations 
+>* Test WHERE clauses in UPDATE and DELETE before running them on a database 
+>* Define constraints on data using features of the database to verify the integrity of the data and referential integrity 
+>* Explain what a Data Structure is 
+>* Explain what Big-O notation is, how it is computed, and how it is used 
+>* Demonstrate how to create a Dynamic Array 
+>* Demonstrate how to create a LinkedList 16. List the differences between an ArrayList and a LinkedList
+
+* Complete: SQL Joins (~8 hours)
+* Complete: Insert, update, and delete (~8 hours)
+* Watch: Data Structures and Algorithms for Beginners (~2 hours)
+* Read: Difference between ArrayList and LinkedList (~25 mins)
+* Watch: Do you need to learn Data Structures and Algorithms? (~25 mins)
+* Weekly algorithm problem via HackerRank (~1 hour)
+* Take Notes on Individual Learning Progress (~15 mins)
+
