@@ -1,15 +1,15 @@
 # Module-1 Weekly Assignments
-   * [Week 00 - Orientation Week](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/wiki/Module-1-Weekly-Assignments#week-00)
-   * [Week 01 - Foundations](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/wiki/Module-1-Weekly-Assignments#week-01)
-   * [Week 02 - Foundations](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/wiki/Module-1-Weekly-Assignments#week-02)
-   * [Week 03 - Foundations](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/wiki/Module-1-Weekly-Assignments#week-03)
-   * [Week 04 - Foundations](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/wiki/Module-1-Weekly-Assignments#week-04)
-   * [Week 05 - Foundations](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/wiki/Module-1-Weekly-Assignments#week-05)
-   * [Week 06 - Foundations](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/wiki/Module-1-Weekly-Assignments#week-06)
-   * [Week 07 - Foundations](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/wiki/Module-1-Weekly-Assignments#week-07)
-   * [Week 08 - Foundations](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/wiki/Module-1-Weekly-Assignments#week-08)
-   * [Week 09 - Foundations](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/wiki/Module-1-Weekly-Assignments#week-09)
-   * [Week 10 - Foundations](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/wiki/Module-1-Weekly-Assignments#week-10)
+* [Week 00 - Orientation Week](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/wiki/Module-1-Weekly-Assignments#week-00)
+* [Week 01 - Foundations](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/wiki/Module-1-Weekly-Assignments#week-01)
+* [Week 02 - Foundations](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/wiki/Module-1-Weekly-Assignments#week-02)
+* [Week 03 - Foundations](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/wiki/Module-1-Weekly-Assignments#week-03)
+* [Week 04 - Foundations](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/wiki/Module-1-Weekly-Assignments#week-04)
+* [Week 05 - Foundations](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/wiki/Module-1-Weekly-Assignments#week-05)
+* [Week 06 - Foundations](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/wiki/Module-1-Weekly-Assignments#week-06)
+* [Week 07 - Foundations](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/wiki/Module-1-Weekly-Assignments#week-07)
+* [Week 08 - Foundations](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/wiki/Module-1-Weekly-Assignments#week-08)
+* [Week 09 - Foundations](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/wiki/Module-1-Weekly-Assignments#week-09)
+* [Week 10 - Foundations](https://github.com/Haydasaurus/Merit-America-Java-Bootcamp-Notes/wiki/Module-1-Weekly-Assignments#week-10)
 
 ---
 
