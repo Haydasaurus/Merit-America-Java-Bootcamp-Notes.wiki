@@ -114,7 +114,7 @@ For your second Tech Squad this week, you are required to complete the following
 >* Describe the difference between Linear search and Binary Search
     
 * Complete: Database design (~6 hours)
-* Watch: How to design your first database (~25 mins) Assignment](https://learn.meritamerica.org/mod/assign/view.php?id=21880)
+* Watch: How to design your first database (~25 mins)
 * Complete: DAO access and DAO (~8 hours)
 * Complete: DAO testing (~2 hours)
 * Watch: Data Structures: Trees (~25 mins)
