@@ -156,10 +156,53 @@ For your second Tech Squad this week, you are required to complete the following
 ---
 
 # Week 14
+During this light week, you will get introduced to HTTP and how the Internet works. This is an important foundation to creating applications that communicate over the internet. Think about your mobile banking or using email -- you will hopefully have a much better understanding of how these web applications communicate between your phone/browser and their servers. 
+
+You will also get a further look at Algorithms this week. You'll be introduced to a few Sorting Algorithms as well as some tips and tricks to consider when attempting coding challenges (both in Technical Interviews as well as the HackerRank problems you'll continue to face in this program). 
+
+Dedicate the first part of your week to solving the Pair Programming assignment with your partner so you have ample time to review the content presented this week as well as catch up on materials from the prior week you feel needs further review. 
+
+Although we won't have Technical Squads this week, you will have Technical Small Group coaching sessions and your trainers are available on Slack to support you and answer any questions (conceptual or technical). 
+
+Happy coding!
+
+**Technical Skill Development**
+>**Learning Objectives**
+>* Explain the purpose of IP Addresses, DNS, Ports, HTTP, TLS 
+>* Identify and explain the purpose of the main components of HTTP, including Methods, Resources, Headers, Request Body, Status Codes, Request / Response (Stateless) 
+>* Explain the steps of a typical HTTP request between a web browser and a server 
+>* Explain what a GET request is used for 
+>* Recognize that a 2xx Status Code indicates "success" 
+>* Make an HTTP GET request using Postman and inspect the result 
+>* Explain how Bubble Sort works 
+>* Explain how Merge Sort works 
+>* Explain how Quick Sort works
+
+* Complete: Data Security (~3 hours)
+* Complete: Networking and HTTP (~4 hours)
+* Watch: HTTP and the Web (~15 mins)
+* Complete: Postman (~1 hour)
+* Watch: Algorithms: Bubble Sort (~15 mins)
+* Watch: Algorithms: Merge Sort (~15 mins)
+* Watch: Algorithms: Quick Sort (~15 mins)
+* Complete: Pair Programming Assignment #2 (~8 hours)
+* Weekly algorithm problem via HackerRank (~1 hour)
+* Take Notes on Individual Learning Progress (~15 mins)
+
+**Professional Skill Development**
+**Learning Objectives**
+
+**Intro to Interview**
+>* Learners will be able to identify job interview best practices
+>* Learners will be able to differentiate between types of interviews and interviewers
+>* Learners will be able to identify and evaluate strategies for successfully managing their personal presentation (e.g. dress code, nonverbal communication) in interviewing
+>* Learners will be able to successfully employ trusted formats to answer common interview questions
+>* Learners will be able to identify and respond to a behavioral interview questions
 
 ---
 
 # Week 15
+
 
 ---
 
