@@ -33,6 +33,25 @@ Be sure you have installed PostgreSQL and Postman as well as accepted the invita
 
 Happy querying!
 
+
+
+---
+
+# Week 12
+Querying data from a table in a database is very useful; however, did you know that your database can have more than one table? And that the data between those tables can be related to one another? Can you create a query for data that spans more than one table? Yes, yes you can!
+
+You'll be learning about this as well as how to insert data into tables, update that data, and even delete data using SQL -- it's a powerful language!
+
+You will also be introduced to Data Structures and Algorithms, specifically dynamic arrays (hint: you've used these before) and Linked Lists which is a different type of collection structure as compared with arrays. While you likely will not have to implement your own Linked List in the "real world", it is important to understand the node structure and the algorithms associated with this structure because it will give you a better understanding of how they work and if they will be the right structure for your solution. It is also important to understand the difference between an array-based vs a node-based structure as this is a common interview question: what is the difference between a LinkedList and an ArrayList in Java and when would you choose to use each?
+
+For your first Tech Squad this week, you are required to complete the following (including the tutorial and quiz):
+* SQL Joins 
+
+For your second Tech Squad this week, you are required to complete the following (including the tutorial and quiz):
+* Insert, update, and delete
+
+Happy querying!
+
 **Technical Skill Development**
 >**Learning Objectives**
 >* Define primary and foreign keys and explain how they are used in a relational database 
@@ -59,3 +78,49 @@ Happy querying!
 * Weekly algorithm problem via HackerRank (~1 hour)
 * Take Notes on Individual Learning Progress (~15 mins)
 
+**Professional Skill Development**
+>**Learning Objectives**
+>
+>**Topic: Cover Letters**
+>* Compose and maintain a cover letter that lands an interview throughout career
+>* Identify the differences between a poorly constructed and high-quality cover letters
+
+---
+
+# Week 13
+So far you've been learning to use a database with pure SQL. This week, you're going to learn how to design your own databases as well as how to access a database from a Java application. 
+
+You will also be working with your partner on your first Pair Programming assignment for this module focused on databases. For your first Tech Squad this week, you are required to complete the following (including the tutorial): 
+* Database design 
+
+For your second Tech Squad this week, you are required to complete the following (including the tutorial and quiz):
+* DAO pattern 
+
+**Technical Skill Development**
+>**Learning Objectives**
+>* Define normalization in context of a relational database 
+>* Use CREATE statements to define the tables of a new database 
+>* Use constraint statements to ensure data integrity of a database 
+>* Describe how users and user permissions can be used to limit access to a database and its tables and actions 
+>* Define Data Access Object and explain why it is good for decoupling code 
+>* Write a DAO for accessing data in a file 
+>* Explain CRUD in terms of DAO 
+>* Identify functionality that belongs in a DAO (and which doesn't) 
+>* Inject DAO code into a controller 
+>* Define and explain the use of Dependency Injection 
+>* Understand the implications of the Singleton pattern when used with DI 
+>* Explain how the Tree data structure is built using nodes 
+>* List 3 tree traversals 
+>* Describe the difference between Linear search and Binary Search
+    
+* Complete: Database design (~6 hours)
+* Watch: How to design your first database (~25 mins) Assignment](https://learn.meritamerica.org/mod/assign/view.php?id=21880)
+* Complete: DAO access and DAO (~8 hours)
+* Complete: DAO testing (~2 hours)
+* Watch: Data Structures: Trees (~25 mins)
+* Complete: Pair Programming Assignment #1 (~8 hours)
+* Watch: Linear Search (~25 mins)
+* Watch: Binary Search (~25 mins)
+* Watch: Algorithms: Binary Search (~25 mins)
+* Watch: Imposter Syndrome (~25 mins)
+* Take Notes on Individual Learning Progress (~15 mins)
