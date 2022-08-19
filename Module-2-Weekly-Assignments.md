@@ -33,7 +33,35 @@ Be sure you have installed PostgreSQL and Postman as well as accepted the invita
 
 Happy querying!
 
+**Technical Skill Development**
+>**Learning Objectives**
+>* Define what a Relational Database Management System is 
+>* Use a GUI application to connect to a local database 
+>* Write and execute simple select statements using SELECT, FROM, and WHERE 
+>* Define the terms `table`, `row` and `column` in relation to a database 
+>* Look up metadata information about a database in the GUI application 
+>* Use functions like CONCAT and ABS to perform simple operations on selected data
+>* Create aggregate information using GROUP BY to group rows together 
+>* Use aggregate functions like AVG, SUM, COUNT, MIN, MAX 
+>* Use the ORDER BY clause to order results from the database 
+>* Use the LIMIT clause to limit the number of rows returned by the database 
+>* Explain how Generics are used in Java's Collections classes/interfaces 
+>* Explain how to create your own Generic class 
+>* Explain how instance equality works in Java and the significance of the equals() and hashCode() methods 
+>* Demonstrate how to create an Anonymous class in Java 
+>* Use Comparable/Comparator to sort objects in a Java Collection
 
+* Complete: Software Installation (~1 hour)
+* Complete: PostgreSQL (~2 hours)
+* Complete: Intro to databases (~8 hours)
+* Complete: Ordering, limiting, and grouping (~8 hours)
+* Watch: SQL & Data Analytics for Beginners (~25 mins)
+* Watch: Java Generics (~25 mins)
+* Watch: Overriding equals() and hashCode() (~25 mins)
+* Watch: Anonymous classes (~25 mins)
+* Watch: Comparable/Comparator (~25 mins)
+* Take Notes on Individual Learning Progress (~15 mins)
+* Weekly algorithm problem via HackerRank (~1 hour)
 
 ---
 
@@ -124,3 +152,28 @@ For your second Tech Squad this week, you are required to complete the following
 * Watch: Algorithms: Binary Search (~25 mins)
 * Watch: Imposter Syndrome (~25 mins)
 * Take Notes on Individual Learning Progress (~15 mins)
+
+---
+
+# Week 14
+
+---
+
+# Week 15
+
+---
+
+# Week 16
+
+---
+
+# Week 17
+
+---
+
+# Week 18
+
+---
+
+# Week 19
+
